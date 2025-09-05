@@ -2,7 +2,7 @@
 
 Welcome! This wiki is designed to serve as your companion for first-year law school. Inside, you’ll find reviewers, case digests, and study notes carefully organized by subject to make your study sessions more efficient and focused.
 
-🎯** Purpose**
+**🎯Purpose**
 
 Law school can feel overwhelming — especially in your first year. This resource is here to help you:
 
